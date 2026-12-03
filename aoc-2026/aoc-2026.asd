@@ -25,6 +25,8 @@
   :serial t
   :components (;; Common tools and libs
                (:file "src/package")
+               (:file "src/util")
+
                ;; Days
                (:file "src/day-01")
                (:file "src/day-02")
