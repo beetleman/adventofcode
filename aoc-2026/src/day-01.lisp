@@ -74,7 +74,7 @@
                day-01-parse
                day-01-1)))
 
-(test:define-test+run day-01-1-test
+(test:define-test+run day-01-2-test
   (test:is =
            163021374
            (~> +day-01-input+

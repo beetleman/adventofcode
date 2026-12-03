@@ -55,7 +55,7 @@
                day-02-parse
                day-02-1)))
 
-(test:define-test+run day-02-1-test
+(test:define-test+run day-02-2-test
   (test:is =
            5515
            (~> +day-02-input+
