@@ -30,6 +30,7 @@
                ;; Days
                (:file "src/day-01")
                (:file "src/day-02")
+               (:file "src/day-03")
 
                ;; Test runner
                (:file "src/main")))
