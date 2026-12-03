@@ -52,27 +52,31 @@
   (day-01 numbers #'<))
 
 (test:define-test+run day-01-1-example-test
-  (test:is = (~> +day-01-example-data+
-                 str:lines
-                 day-01-parse
-                 day-01-1)
-           186276))
+  (test:is =
+           186276
+           (~> +day-01-example-data+
+               str:lines
+               day-01-parse
+               day-01-1)))
 
 (test:define-test+run day-01-2-example-test
-  (test:is = (~> +day-01-example-data+
-                 str:lines
-                 day-01-parse
-                 day-01-2)
-           193050))
+  (test:is =
+           193050
+           (~> +day-01-example-data+
+               str:lines
+               day-01-parse
+               day-01-2)))
 
 (test:define-test+run day-01-1-test
-  (test:is = (~> +day-01-input+
-                 day-01-parse
-                 day-01-1)
-           57062816))
+  (test:is =
+           57062816
+           (~> +day-01-input+
+               day-01-parse
+               day-01-1)))
 
 (test:define-test+run day-01-1-test
-  (test:is = (~> +day-01-input+
-                 day-01-parse
-                 day-01-2)
-           163021374))
+  (test:is =
+           163021374
+           (~> +day-01-input+
+               day-01-parse
+               day-01-2)))

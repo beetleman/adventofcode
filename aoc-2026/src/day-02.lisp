@@ -48,15 +48,17 @@
   (test:is = 103 (~> "roygbvroygbvroygbv" day-02-parse day-02-2)))
 
 (test:define-test+run day-02-1-test
-  (test:is = (~> +day-02-input+
-                 uiop:read-file-string
-                 day-02-parse
-                 day-02-1)
-           3397))
+  (test:is =
+           3397
+           (~> +day-02-input+
+               uiop:read-file-string
+               day-02-parse
+               day-02-1)))
 
 (test:define-test+run day-02-1-test
-  (test:is = (~> +day-02-input+
-                 uiop:read-file-string
-                 day-02-parse
-                 day-02-2)
-           5515))
+  (test:is =
+           5515
+           (~> +day-02-input+
+               uiop:read-file-string
+               day-02-parse
+               day-02-2)))
