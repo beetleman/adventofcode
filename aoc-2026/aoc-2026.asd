@@ -10,6 +10,7 @@
   :license     "MIT"
   :version     "0.1.0"
   :depends-on  (:str
+                :flexi-streams
                 :cl-ppcre
                 :fset
                 :fset/iterate
